@@ -384,6 +384,7 @@ Object.keys(presets).forEach((presetsName)=> {
      filters[filterName].value = preset[filterName]
     })
     applyFilters()
-    
+    filterContainer.innerHTML = "";
+    createFilters()
   })
 })

@@ -1,0 +1,68 @@
+:root {
+  --bg-primary-color: rgb(10, 10, 10);
+  --bg-secondary-color: rgb(40, 40, 40);
+  --bg-active-color: rgb(221, 221, 221);
+  --bg-danger-color: rgb(147, 12, 12);
+  --bg-success-color: rgb(142, 104, 8);
+
+  --text-primary-color: rgba(255, 255, 255);
+  --text-secondary-color: rgba(220, 220, 220);
+  --text-tertiary-color: rgba(152, 152, 152);
+  --text-active-color: rgb(25, 25, 25);
+
+  --padding-xs: 0.25rem;
+  --padding-sm: 0.5rem;
+  --padding-md: 0.75rem;
+  --padding-lg: 1rem;
+  --padding-xl: 1.5rem;
+  --padding-2xl: 2rem;
+  --padding-3xl: 2.5rem;
+  --padding-4xl: 3rem;
+  --padding-5xl: 4rem;
+  --padding-6xl: 5rem;
+
+  --margin-xs: 0.25rem;
+  --margin-sm: 0.5rem;
+  --margin-md: 0.75rem;
+  --margin-lg: 1rem;
+  --margin-xl: 1.5rem;
+  --margin-2xl: 2rem;
+  --margin-3xl: 2.5rem;
+  --margin-4xl: 3rem;
+  --margin-5xl: 4rem;
+  --margin-6xl: 5rem;
+
+  --gutter-xs: 0.25rem;
+  --gutter-sm: 0.5rem;
+  --gutter-md: 0.75rem;
+  --gutter-lg: 1rem;
+  --gutter-xl: 1.5rem;
+  --gutter-2xl: 2rem;
+  --gutter-3xl: 2.5rem;
+  --gutter-4xl: 3rem;
+  --gutter-5xl: 4rem;
+  --gutter-6xl: 5rem;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+  --font-size-6xl: 3.75rem;
+
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-4xl: 2.5rem;
+  --radius-5xl: 3rem;
+  --radius-6xl: 4rem;
+  --radius-full: 9999px;
+}
